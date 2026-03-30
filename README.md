@@ -7,14 +7,14 @@ Lightweight desktop app for managing Claude Code projects on Windows.
 Open PowerShell and paste:
 
 ```powershell
-irm https://raw.githubusercontent.com/shoohey/claude-dashboard/main/client-dist/install.ps1 | iex
+irm https://raw.githubusercontent.com/shoohey/claude-dashboard-client/main/install.ps1 | iex
 ```
 
 ## Manual Install
 
 ```powershell
-git clone https://github.com/shoohey/claude-dashboard.git
-cd claude-dashboard/client-dist
+git clone https://github.com/shoohey/claude-dashboard-client.git
+cd claude-dashboard-client
 npm install
 npm run build:win
 ```

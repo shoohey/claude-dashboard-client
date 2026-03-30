@@ -72,7 +72,7 @@ if (Test-Path $installDir) {
 } else {
     Write-Host ""
     Write-Host "  Downloading Claude Dashboard Client..." -ForegroundColor Cyan
-    git clone https://github.com/shoohey/claude-dashboard.git --depth 1 --sparse $installDir 2>$null
+    git clone https://github.com/shoohey/claude-dashboard-client.git --depth 1 $installDir 2>$null
     if (-not $?) {
         # Fallback: create directory and copy files
         New-Item -ItemType Directory -Path $installDir -Force | Out-Null
